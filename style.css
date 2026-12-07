@@ -1,0 +1,81 @@
+/* Basic page settings */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f6fc;
+    color: #263447;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Top part of the website */
+header {
+    background-color: #173b68;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-weight: bold;
+}
+
+/* Main content sections */
+section {
+    background-color: white;
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* Section headings */
+h2 {
+    color: #173b68;
+    border-bottom: 2px solid #d8e5f5;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #28629a;
+}
+
+/* Workshop boxes */
+.workshop {
+    background-color: #f2f6fc;
+    padding: 15px;
+    margin: 15px 0;
+    border-left: 4px solid #28629a;
+    border-radius: 5px;
+}
+
+/* Bottom part of the website */
+footer {
+    background-color: #173b68;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Make the website fit smaller screens */
+@media screen and (max-width: 600px) {
+    section {
+        margin: 15px;
+        padding: 18px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+}
